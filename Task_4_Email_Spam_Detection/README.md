@@ -20,6 +20,12 @@ The application is built with **Flask** and provides a clean modern user interfa
 
 ---
 
+## Live Demo
+
+https://spamlens-ai.onrender.com
+
+---
+
 # ✨ Features
 
 - Intelligent Email Spam Detection
