@@ -20,6 +20,12 @@ The application is built with **Flask** and provides a clean modern user interfa
 
 ---
 
+## 🚀 Live Demo
+
+https://spamlens-ai.onrender.com
+
+---
+
 # ✨ Features
 
 - Intelligent Email Spam Detection
@@ -31,30 +37,6 @@ The application is built with **Flask** and provides a clean modern user interfa
 - Flask Backend
 - Clean and Minimal Design
 - Fast Response Time
-
----
-
-# 🚀 Demo
-
-### Home Page
-
-Paste any email message into the input box.
-
-↓
-
-Text Preprocessing
-
-↓
-
-TF-IDF Vectorization
-
-↓
-
-Linear Support Vector Machine
-
-↓
-
-Spam / Not Spam Prediction
 
 ---
 
