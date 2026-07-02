@@ -20,7 +20,7 @@ The application is built with **Flask** and provides a clean modern user interfa
 
 ---
 
-## Live Demo
+## 🔗 Live Demo
 
 https://spamlens-ai.onrender.com
 
