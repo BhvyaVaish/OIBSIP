@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SpamLens - Prediction Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/6d2ea823d0.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+<div class="background-grid"></div>
+
+<div class="gradient-orb orb1"></div>
+
+<div class="gradient-orb orb2"></div>
+
+<div class="gradient-orb orb3"></div>
+
+<div class="page-wrapper">
+
+<header>
+
+<nav>
+
+<div class="logo">
+
+<div class="logo-icon">
+
+<i class="fa-solid fa-shield"></i>
+
+</div>
+
+<div class="logo-text">
+
+<h2>SpamLens</h2>
+
+<p>AI Spam Detection</p>
+
+</div>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="result-section">
+
+<div class="result-card">
+
+{% if prediction == 1 %}
+
+<div class="result-icon spam">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+</div>
+
+<h1 class="spam-text">Spam Detected</h1>
+
+<p>
+
+This message appears to contain characteristics commonly associated with spam.
+
+Please verify before interacting with links or sharing personal information.
+
+</p>
+
+{% else %}
+
+<div class="result-icon ham">
+
+<i class="fa-solid fa-circle-check"></i>
+
+</div>
+
+<h1 class="ham-text">Safe Message</h1>
+
+<p>
+
+Great news! Our AI model predicts this message as legitimate and safe.
+
+</p>
+
+{% endif %}
+
+<div class="result-message">
+
+{{ message }}
+
+</div>
+
+<a href="/" class="again-btn">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Analyze Another Message
+
+</a>
+
+</div>
+
+</section>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

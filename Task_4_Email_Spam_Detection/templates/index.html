@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+      <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SpamLens AI | Intelligent Spam Detection</title>
+
+    <meta name="description"
+          content="SpamLens AI is a Machine Learning powered spam detection platform using Natural Language Processing and Support Vector Machine.">
+
+    <link rel="icon"
+          href="{{ url_for('static', filename='images/favicon.png') }}">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="background-grid"></div>
+
+<div class="gradient-orb orb1"></div>
+<div class="gradient-orb orb2"></div>
+<div class="gradient-orb orb3"></div>
+
+<div class="noise-layer"></div>
+
+<div class="page-wrapper">
+
+<header>
+
+<nav>
+
+<div class="logo">
+
+<div class="logo-icon">
+
+🛡️
+
+</div>
+
+<div class="logo-text">
+
+<h2>SpamLens</h2>
+
+<p>AI Powered Spam Detection</p>
+
+</div>
+
+</div>
+
+<div class="nav-buttons">
+
+<a href="#features">
+
+Features
+
+</a>
+
+<a href="#technology">
+
+Technology
+
+</a>
+
+<a href="#predict">
+
+Analyze
+
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h1>
+
+Protect Your Inbox With
+
+<span>
+
+SpamLens AI
+
+</span>
+
+</h1>
+
+<p>
+
+SpamLens intelligently analyzes email content using
+Natural Language Processing together with a trained
+Support Vector Machine model to accurately classify
+messages as Spam or Not Spam within seconds.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#predict"
+   class="primary-btn">
+
+Start Analyzing
+
+</a>
+
+<a href="#technology"
+   class="secondary-btn">
+
+How It Works
+
+</a>
+
+</div>
+
+<div class="hero-stats">
+
+<div class="mini-stat">
+
+<h3>98%</h3>
+
+<p>Accuracy</p>
+
+</div>
+
+<div class="mini-stat">
+
+<h3>SVM</h3>
+
+<p>Model</p>
+
+</div>
+
+<div class="mini-stat">
+
+<h3>3000+</h3>
+
+<p>Features</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<div class="glass-card"
+     id="predict">
+
+<div class="card-header">
+
+<h2>
+
+Analyze Email
+
+</h2>
+
+<p>
+
+Paste an email below and let SpamLens classify it instantly.
+
+</p>
+
+</div>
+
+<form
+action="/predict"
+method="POST"
+id="predictionForm">
+
+<div class="textarea-container">
+
+<textarea
+
+id="message"
+
+name="message"
+
+required
+
+placeholder="Paste your email message here..."></textarea>
+
+<div class="textarea-footer">
+
+<div
+class="character-count">
+
+<span id="charCount">
+
+0
+
+</span>
+
+Characters
+
+</div>
+
+<div class="typing-status">
+
+Ready
+
+</div>
+
+</div>
+
+</div>
+
+<button
+type="submit"
+id="predictButton">
+
+Analyze Message
+
+<span>
+
+→
+
+</span>
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+class="feature-section"
+id="features">
+
+<div class="section-heading">
+
+<h2>
+
+Why Choose SpamLens?
+
+</h2>
+
+<p>
+
+Built with Machine Learning and designed with a modern AI-first experience.
+
+</p>
+
+</div>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+
+<div class="feature-icon">
+
+🧠
+
+</div>
+
+<h3>
+
+Machine Learning
+
+</h3>
+
+<p>
+
+Support Vector Machine trained on real-world spam datasets for highly accurate predictions.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">
+
+⚡
+
+</div>
+
+<h3>
+
+Real-Time Detection
+
+</h3>
+
+<p>
+
+Emails are cleaned processed vectorized and classified instantly.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">
+
+📄
+
+</div>
+
+<h3>
+
+Natural Language Processing
+
+</h3>
+
+<p>
+
+Advanced preprocessing including stemming stopword removal tokenization and TF-IDF.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">
+
+🔒
+
+</div>
+
+<h3>
+
+Reliable Predictions
+
+</h3>
+
+<p>
+
+Built using a complete Machine Learning pipeline from preprocessing to deployment.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+class="technology-section"
+id="technology">
+
+<div class="section-heading">
+
+<h2>
+
+Technology Stack
+
+</h2>
+
+<p>
+
+Every prediction follows a complete Machine Learning workflow.
+
+</p>
+
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<div class="timeline-number">
+
+1
+
+</div>
+
+<h3>
+
+Input Email
+
+</h3>
+
+<p>
+
+User enters an email message.
+
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<div class="timeline-number">
+
+2
+
+</div>
+
+<h3>
+
+Text Cleaning
+
+</h3>
+
+<p>
+
+Tokenization stopword removal punctuation removal and stemming.
+
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<div class="timeline-number">
+
+3
+
+</div>
+
+<h3>
+
+TF-IDF
+
+</h3>
+
+<p>
+
+Converts cleaned text into numerical feature vectors.
+
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<div class="timeline-number">
+
+4
+
+</div>
+
+<h3>
+
+Linear SVM
+
+</h3>
+
+<p>
+
+Predicts whether the email is Spam or Not Spam.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<div class="footer-top">
+
+<h2>
+
+SpamLens
+
+</h2>
+
+<p>
+
+Machine Learning • NLP • Flask • Scikit-Learn
+
+</p>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>
+
+Designed and Developed by Bhvya Vaish
+
+</p>
+
+</div>
+
+</footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
