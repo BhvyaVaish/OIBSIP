@@ -28,11 +28,26 @@ OIBSIP/
 │   ├── Unemployment in India.csv
 │   └── screenshots/
 │
-├── Task_3_Project_Name/
+├── Task_3_Car_Price_Prediction/
+│   ├── README.md
+│   ├── Task_3_Car_Price_Prediction.ipynb
+│   ├── car_price_model.pkl
+│   ├── Dataset.csv
+│   ├── Procfile
+│   ├── app.py
+│   ├── requirements.txt
+│   └── screenshots/
 │
-├── Task_4_Project_Name/
-│
-└── Task_5_Project_Name/
+├── Task_4_Email_Spam_Detection/
+│   ├── README.md
+│   ├── Task_4_Email_Spam_Detection.ipynb
+│   ├── spam_model.pkl
+│   ├── vectorizer.pkl
+│   ├── Dataset.csv
+│   ├── Procfile
+│   ├── app.py
+│   ├── requirements.txt
+│   └── screenshots/
 ```
 
 ## Technologies Used
@@ -50,7 +65,7 @@ OIBSIP/
 **Bhvya Vaish**
 
 
-## Acknowledgement
+# Acknowledgement
 
 I would like to thank Oasis Infobyte for providing this internship opportunity and practical exposure to Data Science projects.
 =======
@@ -58,9 +73,6 @@ I would like to thank Oasis Infobyte for providing this internship opportunity a
 
 This repository contains all projects completed during the Oasis Infobyte Data Science Internship.
 
-## Tasks
-
-* Task 2 - Unemployment Analysis
 
 ## Technologies Used
 
@@ -72,8 +84,3 @@ This repository contains all projects completed during the Oasis Infobyte Data S
 * Scikit-Learn
 * Google Colab
 
-## Author
-
-Bhvya Vaish
->>>>>>> 9ecbad8 (Added README and requirements for Car Price Prediction)
-"# Car-Worth" 
