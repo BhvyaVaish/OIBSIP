@@ -57,30 +57,18 @@ OIBSIP/
 * NumPy
 * Matplotlib
 * Seaborn
+* Scikit-Learn
 * Google Colab
 * Jupyter Notebook
+
+
+
+# Acknowledgement
+**I would like to thank Oasis Infobyte for providing this internship opportunity and practical exposure to Data Science projects.**
+This repository contains all projects completed during the Oasis Infobyte Data Science Internship.
 
 ## Author
 
 **Bhvya Vaish**
 
-
-# Acknowledgement
-
-I would like to thank Oasis Infobyte for providing this internship opportunity and practical exposure to Data Science projects.
-=======
-# Oasis Infobyte Data Science Internship
-
-This repository contains all projects completed during the Oasis Infobyte Data Science Internship.
-
-
-## Technologies Used
-
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Scikit-Learn
-* Google Colab
 
