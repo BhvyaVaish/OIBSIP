@@ -9,7 +9,7 @@ Developed as part of the **Oasis Infobyte Data Science Internship (OIBSIP)**.
 
 ## Live Demo
 
-https://car-price-predictor-x492.onrender.com/
+https://car-worth.onrender.com/
 
 ---
 
