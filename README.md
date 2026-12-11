@@ -11,9 +11,9 @@ The internship focuses on applying Data Science concepts to real-world datasets 
 | Task No. | Project Name                   | Status      |
 | -------- | ------------------------------ | ----------- |
 | Task 2   | Unemployment Analysis in India | Completed   |
-| Task 3   | Coming Soon                    | In Progress |
-| Task 4   | Coming Soon                    | Pending     |
-| Task 5   | Coming Soon                    | Pending     |
+| Task 3   | Car Price Prediction           | Completed   |
+| Task 4   | Email Spam Detection           | Completed   |
+
 
 ## Repository Structure
 
